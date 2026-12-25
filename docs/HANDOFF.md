@@ -1,6 +1,6 @@
 # ChainOps AI — Engineering Handoff
 
-**Read this first, then [AGENTS.md](../AGENTS.md) (rules),
+**Read this first, then [ENGINEERING.md](ENGINEERING.md) (rules),
 [docs/ARCHITECTURE.md](ARCHITECTURE.md) (how it actually works),
 [docs/DOMAIN-MODELS.md](DOMAIN-MODELS.md) (entity shapes), [docs/DEVELOPMENT.md](DEVELOPMENT.md)
 (commands).** Everything here is verified against the local working tree.

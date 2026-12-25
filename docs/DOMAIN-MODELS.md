@@ -232,7 +232,7 @@ Conventions used by every model:
 ## Planned models (NOT yet implemented — future phases)
 
 These do **not** exist in `src/types/domain.ts` or anywhere else. They are listed per
-[docs/ROADMAP.md](ROADMAP.md) so agents plan shapes early, but must not be created until the
+[docs/ROADMAP.md](ROADMAP.md) so shapes are planned early, but must not be created until the
 owning phase.
 
 | Planned model | Phase | Intended shape (sketch) |

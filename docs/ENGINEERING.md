@@ -1,8 +1,8 @@
-# AGENTS.md — Engineering Rules for Coding Agents
+# Engineering rules
 
-This file establishes permanent rules for any agent (human or AI) working in this repository.
-Read it fully before making changes. For the current state of the system, see
-[docs/HANDOFF.md](docs/HANDOFF.md) and [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md).
+These are the rules for anyone working in this repository.
+Read them fully before making changes. For the current state of the system, see
+[HANDOFF.md](HANDOFF.md) and [ARCHITECTURE.md](ARCHITECTURE.md).
 
 ---
 
@@ -44,7 +44,7 @@ simulated — never presented as controlling real infrastructure.
 | Phase 12 — Multichain Infrastructure | Simulated chain/RPC health with policy-gated failover and recovery links | **COMPLETED** |
 
 Do not assume a phase is complete unless the code proves it. Verify in
-[docs/ARCHITECTURE.md](docs/ARCHITECTURE.md), which distinguishes REAL / MOCKED / SIMULATED /
+[ARCHITECTURE.md](ARCHITECTURE.md), which distinguishes REAL / MOCKED / SIMULATED /
 PLACEHOLDER / NOT IMPLEMENTED.
 
 ---
@@ -82,7 +82,7 @@ Adapters (src/server/adapters/**)  ·  Simulation (src/server/core/simulation/**
 
 - TypeScript strict mode is on (`tsconfig.json`). No new `any`; no `@ts-ignore`.
 - Avoid unsafe casts (`as unknown as X` outside the three established `globalThis` singletons).
-- Reuse existing abstractions before creating new ones (see [docs/HANDOFF.md](docs/HANDOFF.md)
+- Reuse existing abstractions before creating new ones (see [HANDOFF.md](HANDOFF.md)
   for the list). Duplicated business logic is a bug.
 - Keep components focused; extract feature components under `src/features/<domain>/`.
 - Use semantic domain types from `src/types/domain.ts`; do not re-invent string unions that
@@ -177,11 +177,10 @@ Before modifying existing code:
 8. Review the diff.
 9. Fix any introduced problems.
 
-Do not rewrite unrelated modules. Do not silently remove existing functionality. Do not commit
-unless explicitly asked.
+Do not rewrite unrelated modules. Do not silently remove existing functionality.
 
 ## PHASE RULE
 
-Only implement the phase explicitly requested by the user. Do not automatically continue into
-future phases, and do not "finish" other placeholders opportunistically. The roadmap sequence
-lives in [docs/ROADMAP.md](docs/ROADMAP.md).
+Work on one phase at a time. Do not start a future phase early, and do not "finish" other
+placeholders along the way. The roadmap sequence
+lives in [ROADMAP.md](ROADMAP.md).
